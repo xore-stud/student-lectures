@@ -1,6 +1,6 @@
 // УКАЖИТЕ ЗДЕСЬ владельца GitHub и название публичного репозитория.
-const GITHUB_USER = "YOUR_GITHUB_USERNAME";
-const GITHUB_REPO = "YOUR_REPOSITORY_NAME";
+const GITHUB_USER = "xore-stud";
+const GITHUB_REPO = "student-lectures";
 
 const DIRECTIONS = [
   {
