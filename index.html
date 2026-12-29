@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="Учебные лекции в формате PDF для студентов.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Лекции">
+
+  <title>Учебные лекции</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="./" aria-label="На главную" id="homeLink">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M4.5 7.8c4.7-.8 8.4.1 11.5 2.5v16c-3.1-2.4-6.8-3.3-11.5-2.5V7.8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M27.5 7.8c-4.7-.8-8.4.1-11.5 2.5v16c3.1-2.4 6.8-3.3 11.5-2.5V7.8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M16 10.3v16" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-kicker">LECTURE LIBRARY</span>
+          <span class="brand-name">Учебные лекции</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <span class="offline-label" id="connectionStatus" aria-live="polite">Онлайн</span>
+        <button class="install-button" id="installButton" type="button" hidden>Установить</button>
+      </div>
+    </header>
+
+    <main class="main-content" id="app" aria-live="polite">
+      <div class="initial-loading">Загрузка приложения…</div>
+    </main>
+
+    <footer class="app-footer">
+      <span>Учебная библиотека</span>
+      <span>PDF-лекции</span>
+    </footer>
+  </div>
+</body>
+</html>
